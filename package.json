@@ -1,0 +1,1 @@
+{ "name": "yb-a603-starter", "private": true, "scripts": { "build": "node build.js" } }
